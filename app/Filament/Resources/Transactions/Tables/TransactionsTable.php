@@ -15,7 +15,7 @@ class TransactionsTable
     {
         return $table
             ->columns([
-                TextColumn::make('name')
+                TextColumn::make('user_id')
                     ->numeric()
                     ->sortable(),
                 TextColumn::make('date')
