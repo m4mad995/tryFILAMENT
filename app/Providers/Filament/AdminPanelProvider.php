@@ -28,6 +28,7 @@ class AdminPanelProvider extends PanelProvider
             ->id('admin')
             ->path('admin')
             ->login()
+            ->resourceCreatePageRedirect('index')
             ->colors([
                 'primary' => Color::Amber,
             ])
@@ -56,4 +57,5 @@ class AdminPanelProvider extends PanelProvider
                 Authenticate::class,
             ]);
     }
+    
 }
